@@ -1,6 +1,6 @@
 <div align="center">
 
-[![MDisco. Press space.](.github/readme/hero.png)](https://mdisco.adx.cool/)
+[![MDisco: Markdown, rendered in Quick Look. Select a .md file in the Finder, press space.](.github/readme/hero.png)](https://mdisco.adx.cool/)
 
 ![macOS](https://img.shields.io/badge/macOS-26%20Tahoe+-black?logo=apple)
 ![Price](https://img.shields.io/badge/price-free-2E44C4)
